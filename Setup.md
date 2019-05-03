@@ -1,0 +1,1 @@
+To use Scorpion in your project, you must import it after three.js. Scorpion includes the `spnLoadThree(location)` function for loading three.js into your project without HTML, but it's unreliable.
