@@ -3,4 +3,5 @@ Creating an untextured cube is easy with the `spnCube()` function. Using this fu
 
 `spnCube(material, color, length, width, depth, x, y, z)`
 
-What each of the functions do is pretty obvious. This function just attaches a cube with a basic material to the scene and renders it.
+The **only** available material at the moment is the "basic" material. The color variable **must** be written as a hex value.
+
