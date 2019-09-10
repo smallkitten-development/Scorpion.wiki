@@ -2,7 +2,7 @@
 
 You can use the `spnLight()` function to add lights to your scene. Currently, the only light available is an ambient light, however more will be added soon.
 
-`**spnLight(type, color);**`
+`spnLight(type, color);`
 
 If you set up your scene right, you should see this:
 
