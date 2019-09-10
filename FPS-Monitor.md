@@ -1,0 +1,1 @@
+Scorpion.js includes the great open source Stats.js FPS tracker created by mrdoob. It can be activated by adding the `spnStats()` function to the onload of your body element. 
