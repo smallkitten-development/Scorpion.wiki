@@ -4,4 +4,8 @@ In order to get the most consistent results, just import it into your project li
 
 `<script src="scorpion.js"></script>`
 
-Once you have both three.js and Scorpion imported into your project, you can start using scorpion in your project. 
+Once you have both three.js and Scorpion imported into your project, you can start using scorpion in your project.
+
+You can check if Scorpion was added to your project correctly by checking the console. You should see an output saying `scorpion x.x`. You can also check if Scorpion was added to your project by running the `exampleScene()` function, which will add a rotating wireframe cube and a light to a blank scene.
+
+![example scene image](https://cdn1.imggmi.com/uploads/2019/9/10/6331c7f8ff758f430024e2faf93de800-full.png)
