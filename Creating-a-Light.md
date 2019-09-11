@@ -4,7 +4,7 @@ You can use the `spnLight()` function to add lights to your scene. Currently, th
 
 `spnLight(type, color, x, y, z, intensity, shadow);`
 
-Ambient lighting does not require setting a position, and it lights every object within your scene equally.
+Ambient lighting does not require setting a position, and it lights every object within your scene equally. The `shadow` variable is a true/false value that tells the engine if objects hit by the light should cast shadows,
 
 If you set up your scene right using ambient lighting, you should see this:
 
