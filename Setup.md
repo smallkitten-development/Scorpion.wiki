@@ -9,3 +9,16 @@ Once you have both three.js and Scorpion imported into your project, you can sta
 You can check if Scorpion was added to your project correctly by checking the console. You should see an output saying `scorpion x.x`. You can also check if Scorpion was added to your project by running the `exampleScene()` function, which will add a rotating wireframe cube and a light to a blank scene.
 
 ![example scene image](https://cdn1.imggmi.com/uploads/2019/9/10/6331c7f8ff758f430024e2faf93de800-full.png)
+
+## Included engine colors
+
+There are several colors built into the engine as variables, so they're easy to access for materials, lighting, ect.
+
+* black
+* white
+* red
+* orange
+* yellow
+* green
+* blue
+* purple
