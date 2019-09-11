@@ -6,4 +6,6 @@ To enable forward, backward, left, and right camera movement and arrow key rotat
 
 `spnControl(true, keyboard)`
 
+Movement can be weird, since this just involves moving the position of the camera based on specific key presses.
+
 ![movement gif](https://i.imgur.com/dHRDJYT.gif)
