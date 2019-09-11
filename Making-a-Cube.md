@@ -8,3 +8,11 @@ The currently available materials in Scorpion are basic, lambert, and phong. You
 If you set up your scene right using a basic material and an ambient lightm you should see a cube.
 
 ![example scene function](https://cdn1.imggmi.com/uploads/2019/9/10/6331c7f8ff758f430024e2faf93de800-full.png)
+
+### Cube Names
+
+These are the names of cubes that you may need for adding animation to them:
+
+* spnBasicCube
+* spnLambertCube
+* spnPhongCube
