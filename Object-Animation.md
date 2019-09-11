@@ -4,4 +4,6 @@ You can use the `spnAnimate()` function to easily add rotation or animation to y
 
 `spnAnimate(object, x, y)`
 
-Object is the object you want to add the animation to, and x and y are the amount of rotation per animation update frame. You can see this in action on the `exampleScene()` function.
+You **must** include the object name in parenthesis or else you will get an error.
+
+`Object` is the object you want to add the animation to, and x and y are the amount of rotation per animation update frame. You can see this in action using the `exampleScene()` function.
