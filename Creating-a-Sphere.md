@@ -4,4 +4,4 @@ Creating a sphere in your scene is easy using `spnSphere()`
 
 If you created your sphere right, you should see something like this:
 
-![sphere image](blob:https://imgur.com/45194746-d517-46e1-8ddb-cd70ad591dc3)
+![sphere image](https://cdn1.imggmi.com/uploads/2019/9/16/34112978c836134314de673b3d1fc8e0-full.png)
