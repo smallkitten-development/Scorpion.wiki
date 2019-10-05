@@ -1,6 +1,6 @@
 Welcome to the Scorpion-Engine wiki!
 
-Here you can find easy documentation for working with Scorpion. This wiki is kept up to date with the most recent development branch updates.
+This wiki is currently in the process of being rewritten as Scorpion is currently undergoing a rewrite.
 
 * Last master update: 9/11/19
 * Last development branch update: 9/12/19
