@@ -1,8 +1,4 @@
-Welcome to the Scorpion-Engine wiki!
-
-This wiki is currently in the process of being rewritten as Scorpion is currently undergoing a rewrite.
-
-* Last master update: 9/11/19
-* Last development branch update: 9/12/19
+## Welcome to the Scorpion Engine wiki!
+Scorpion was rewritten on 10/4 to include a lot of new and helpful features for 3D web development. The wiki has been updated to reflect the changes, take a look!
 
 ![cool gif](https://i.imgur.com/V4a5URs.gif)
