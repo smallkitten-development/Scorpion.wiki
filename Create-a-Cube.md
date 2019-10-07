@@ -1,16 +1,17 @@
 ### Creating a cube in Scorpion
-You can create a cube using the `spnCube()` function.
+You can create a cube using the `spnFloor()` function.
 
 Input parameters:
 
-`spnCube(material, clr, l, w, depth, x, y, z, wirefrm, objectName)`
+`spnFloor(material, width, height, x, y, z, triangles, clr, wirefrm, objectName)`
 
-- `material` - basic/lambert/phong - the type of material you want applied to your cube mesh
-- `clr` - color - the color of the material applied to your cube mesh
-- `l` - number - length of your cube mesh
-- `w` - number - width of your cube mesh
-- `depth` - number - depth of your cube mesh
-- `x` - number - the position of your cube mesh on the x axis
-- `y` - number - the position of your cube mesh on the y axis
-- `z` - number - the position of your cube mesh on the z axis
+- `material` - basic/lambert/phong - the type of material you want applied to your floor plane
+- `width` - number - width of your floor plane
+- `height` - number - length of your floor plane
+- `x` - number - the position of your floor plane on the x axis
+- `y` - number - the position of your floor plane on the y axis
+- `z` - number - the position of your floor plane on the z axis
+- `triangles` - number - the number of triangles in your floor mesh
+- `color` - color - the color of the material applied to your floor plane
 - `wirefrm` - true/false - enable/disable wireframe
+- `objectName` - string - name of your floor plane
