@@ -3,10 +3,8 @@ Creating a scene is **super** easy in Scorpion. With only one line of code, it i
 
 Input parameters:
 
-`spnScene(alias, dyn, fov, x, y, z, backgroundColor)`
+`spnScene(fov, x, y, z, backgroundColor)`
 
-- `alias` - true/false - enables or disables antialiasing within the renderer
-- `dyn` - true/false - enables or disables renderer scaling when the window size changes
 - `fov` - number - camera field of view
 - `x` - number - camera position on the x axis
 - `y` - number - camera position on the y axis
