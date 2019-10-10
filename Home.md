@@ -1,4 +1,6 @@
 ## Welcome to the Scorpion Engine wiki!
-Scorpion was rewritten on 10/4 to include a lot of new and helpful features for 3D web development. The wiki has been updated to reflect the changes, take a look!
+This Wiki is updated as frequently as possible and is kept up to date with the Scorpion Development Branch. Most of the things included in the Wiki are also included in the master branch, however there may be a few things that aren't.
+
+I recommend using only the master branch release, however if you find that something documented in the Wiki isn't working, try switching to the development branch version of Scorpion.
 
 ![cool gif](https://i.imgur.com/V4a5URs.gif)
